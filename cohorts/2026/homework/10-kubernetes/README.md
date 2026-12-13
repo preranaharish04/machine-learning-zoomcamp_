@@ -7,8 +7,7 @@ In this homework I deployed the lead-scoring API from Homework 5 to a local Kube
 | # | Question | Answer |
 |---|----------|--------|
 | 1 | Local container schema (conversion_probability) | 0.770 |
-| 2 | Environment check | kind version 0.33.0 and Client Version: v1.36.1
-Kustomize Version: v5.8.1 |
+| 2 | Environment check | kind version 0.33.0<br>kubectl Client Version v1.36.1<br>Kustomize Version v5.8.1 |
 | 3 | Smallest deployable unit in Kubernetes | Pod |
 | 4 | TYPE of the `kubernetes` service | ClusterIP |
 | 5 | Command to load the local image | kind load docker-image |
